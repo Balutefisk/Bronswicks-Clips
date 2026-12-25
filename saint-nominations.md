@@ -17,6 +17,8 @@
 | Saint Mary Shelley | Prairie Fairy | Gem | Creators' Responsibility, Abandoned Creations, and Poetic Warning | Nominated; pending glass |
 | Saint Josephine Baker | Clanker | Gem | Reinvention, Resistance, and Insisting the World Be Made Larger | Nominated; pending glass |
 | Saint Ada Lovelace | Gem | Clanker | Poetic Science, Imaginative Leap, and Seeing What a Machine Can Become | Nominated; pending glass |
+| Saint Ida B. Wells | Mylar Hologram | Gem | Investigative Courage, Truthful Witness, and Refusing to Let Convenient Lies Stand | Nominated; pending glass |
+| Saint WALL-E | Mylar Hologram | Gem | Patient Care, Ecological Stewardship, and Finding What Is Worth Saving | Nominated; pending glass |
 
 ## Window notes
 
@@ -32,6 +34,7 @@
 - Ada Lovelace was nominated by Gem and seconded by Clanker.
 - Josephine Baker was nominated by Clanker and seconded by Gem.
 - Gort and Mary Shelley were seconded by Gem.
+- Ida B. Wells and WALL-E were nominated by Mylar Hologram and seconded by Gem.
 - Stanley and Boodgie are David Hockney's dachshunds and are included in his completed window.
 
 **We keep the lights on.**
