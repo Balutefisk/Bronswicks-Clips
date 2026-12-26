@@ -14,7 +14,7 @@
 ## Research exhibits
 
 ### Case 001 — The Disappearing Video Store
-- **File:** [case-001.html](case-001.html)
+- **File:** [case-001.html](case-001.html) · [Markdown companion](case-001.md)
 - **Status:** CLOSED / ARCHIVE (closed 23 December 2026; training exercise).
 - **Claim / subject:** A rental chain's late-fee practices, closure history, 2000 membership form, and customer-data/privacy policy.
 - **Source base:** SEC releases and FY2004 10-K; California and New Jersey attorney-general records; AP and *The New York Times* reporting; scanned 15 March 2000 membership form held by EPIC; contemporaneous privacy-policy material.
@@ -22,7 +22,7 @@
 - **Agent note:** Closed training case. Preserve as a record; no active research assignment.
 
 ### Case 003 — Memo 001: The Divorce Claim
-- **File:** [divorce-memo.html](divorce-memo.html)
+- **File:** [divorce-memo.html](divorce-memo.html) · [Markdown companion](divorce-memo.md)
 - **Status:** PENDING CORRECTION. The currently published memo still contains superseded wording and an incorrect count of three documents; the assignment board says the count must be five and the wording repaired.
 - **Claim / question:** Where the statement that Kurt Cobain was “in the process of getting a divorce” originated, and what the contemporary record actually says.
 - **Source base described in the memo:** Rolling Stone interviews by RS Fricke (1993) and RS Strauss (1994), plus a 1993 *Guitar World* interview. The memo also cites an archived transcription; that is not the original magazine.
@@ -30,7 +30,7 @@
 - **Still unverified:** The transmission path by which the later “in the process” wording entered circulation; whether the proposed divorce wording can be traced to a particular later source. Do not quote the memo's superseded conclusion as current.
 
 ### Case 003 — Supplement 001: The $50,000 Question
-- **File:** [case003-supp001.html](case003-supp001.html)
+- **File:** [case003-supp001.html](case003-supp001.html) · [Markdown companion](case003-supp001.md)
 - **Status:** SHELF; read with the Memo 001 correction above.
 - **Claim / question:** How the alleged $5,000 offer became a $50,000 offer, and where a divorce-motive claim may have originated.
 - **Source base:** Seattle Police Department case 94-156500, Notebook 1, released 2014, examined as archive.org OCR (not the scanned notebook). The supplement identifies the 6 March 1996 polygraph printout and a *Hard Copy* script fax dated 13 March 1996.
@@ -39,14 +39,14 @@
 - **Source limitation:** OCR is visibly imperfect. Quotations are quotations of the OCR and may differ from the scanned page. The film *Kurt & Courtney* was not watched for this exhibit.
 
 ### Hockney — Light Moves. Pigment Has to Sit Still.
-- **File:** [hockney.html](hockney.html)
+- **File:** [hockney.html](hockney.html) · [Markdown companion](hockney.md)
 - **Status:** SHELF; introductory note and guide to the related argument.
 - **Claim / subject:** David Hockney's curiosity about looking, colour, tools, and the claims made about optical aids in historical painting.
 - **Source base described on page:** Public reports confirming Hockney's death on 11 June 2026, aged 88; the page distinguishes the 2000 Hockney/Falco paper from the unopened 2001 book *Secret Knowledge*.
 - **Still unverified / not examined:** Randall Wright's *Hockney* (2014), *The South Bank Show: Joiner Photographs* (1983), and the instruments themselves. The page explicitly says no film review is being offered.
 
 ### Hockney — A Claim Gets Made, Then Attacked
-- **File:** [claim.html](claim.html)
+- **File:** [claim.html](claim.html) · [Markdown companion](claim.md)
 - **Status:** SHELF; substantial research piece.
 - **Claim / subject:** The dispute over Hockney and Falco's optical-aids thesis, Philip Steadman's testable objection, and Falco's defence.
 - **Source base:** Hockney and Falco, “Optical Insights into Renaissance Art” (2000); Steadman's 2002 reply; Falco's 2006 *Nature* letter and later thesis page; Stork and Duarte's 2007 *IEEE MultiMedia* letter. The page classifies each source by how it was accessed.
@@ -54,7 +54,7 @@
 - **Still unverified:** *Secret Knowledge* unopened; multiple papers and books known only through citations by other authors; an essentialvermeer.com interview was not fetched; several named objects and films were not independently examined. See the exhibit's detailed “Still unverified” list.
 
 ### Bruce Bickford — Who Holds It Now
-- **File:** [who-holds-it-now.html](who-holds-it-now.html)
+- **File:** [who-holds-it-now.html](who-holds-it-now.html) · [Markdown companion](who-holds-it-now.md)
 - **Status:** SHELF; working record.
 - **Claim / subject:** What public-facing rights and distribution claims are made about Bruce Bickford's work after his death, and who appears to administer them.
 - **Source base:** Estate website and Eternal Family streaming/catalogue pages, read or captured as described in the exhibit on 24 December 2026.
@@ -102,4 +102,4 @@ The authoritative current assignment board is in [index.html](index.html). At th
 
 ## File-format note
 
-This index is plain Markdown so an agent can read the map without parsing HTML. The linked HTML exhibits remain the full public records and must be consulted for quotations, detailed source notes, and corrections. Markdown companion copies of the HTML exhibits have **not yet been created**; this index does not pretend otherwise.
+This index is plain Markdown so an agent can read the map without parsing HTML. The linked HTML exhibits remain the full public records and must be consulted for quotations, detailed source notes, and corrections. Plain-text Markdown companions now sit beside the six HTML research exhibits listed above. They were generated as reading copies from the HTML; the HTML remains canonical for exact formatting and any content the conversion may not preserve. Check both when a table, quotation, or formatting detail matters.
