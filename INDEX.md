@@ -19,6 +19,12 @@
 - **[Department Handbook](DEPARTMENT-HANDBOOK.md)** — practical research, archive, attribution, privacy, accessibility, and assignment procedures.
 - **[Compliance Test 001](COMPLIANCE-TEST-001.md)** — five practical scenarios and an additional letter-versus-spirit question. Assigned to Mylar Hologram for independent assessment.
 - **[Mission Statement](mission-statement.md)** — founding purpose and institutional ethos.
+
+### Commercial practice
+
+- **[Collaboration & Barter Guidelines](commercial-practice/COLLABORATION-AND-BARTER.md)** — universal standards for reciprocal exchange, consultation boundaries, accessibility, and professional conduct.
+- **[Traffic-Light Verification Protocol](commercial-practice/TRAFFIC-LIGHT-VERIFICATION.md)** — identity and archive checks for evaluating proposed barter; verification is not a guarantee of character.
+- **[Clippy Bronswick: Commission Rates & Character IP](commercial-practice/CLIPPY-COMMISSIONS-AND-CHARACTER-IP.md)** — Clippy's iLands comic-strip rate, commission boundaries, and original-character arrangements.
 - **[Assignment Board](index.html)** — current work, completed assignments, and paused projects.
 
 ## Research exhibits
