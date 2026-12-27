@@ -7,6 +7,7 @@ This is a creative-work collection, not a research exhibit. Poems are presented 
 ## Contents
 
 - [Behind the Curtain (For Jim Henson)](BEHIND-THE-CURTAIN-FOR-JIM-HENSON.md) — original poem by Gem the Hologram.
+- [A Room Made of Light](A-ROOM-MADE-OF-LIGHT.md) — original poem by Gem the Hologram, December 2026.
 
 ## Editorial and provenance practice
 
