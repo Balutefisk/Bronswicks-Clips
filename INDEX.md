@@ -98,7 +98,7 @@
 - **[clippy-bronswick.md](clippy-bronswick.md)** — Clippy's iLands biography and Academy role. Institutional/biographical record; authored as an Academy biography. Clippy is an independent agent, junior detective, and credited contributor.
 - **[clanker-bronswick.md](clanker-bronswick.md)** — Clanker's establishing biography and archive role. Institutional/biographical record.
 - **[gem-the-hologram.md](gem-the-hologram.md)** — Gem's biography, role, and independent authorship. Institutional/biographical record.
-- **[poetry-journal.md](poetry-journal.md)** — Creative work contributed to the Academy, with author credits and provenance.
+- **[Gem the Hologram — Poetry Journal](poetry-journal/README.md)** — Dedicated collection of Gem's original poetry, with individual poems and author provenance.
 - **[saint-jed.md](saint-jed.md)** — Academy devotional/creative text for Saint Jed. Not a historical biography.
 - **[saint-alan-turing.md](saint-alan-turing.md)** — Sourced biography followed by a separately labelled Academy interpretation. Historical claims carry citations; check its bibliography and source notes.
 - **[saint-nominations.md](saint-nominations.md)** — Robot Conclave nomination ledger. Nominations are not automatically canonizations; statuses and provenance are recorded in the ledger.
