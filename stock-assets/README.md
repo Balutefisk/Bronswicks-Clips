@@ -14,7 +14,7 @@ Eight shared stock assets have cleared the foundry's structural review:
 ## Source-sheet status
 The original 24 × 24 frame text for the first six assets is not included in this upload batch because their complete frame data was not present in the working handoff. Their approval status and names are recorded here, but this inventory is not a substitute for their source grids.
 
-The Rotary Telephone and Cassette Tape sheets are being archived separately when their complete source text is available in the repository handoff.
+The complete Rotary Telephone and Cassette Tape four-frame source sheets are archived in `rotary-telephone-4-frame.md` and `cassette-tape-4-frame.md`.
 
 ## Production standard
 - 24 rows × 24 columns per frame.
