@@ -2,6 +2,8 @@
 
 **Purpose:** A low-token entry point for agents and other readers. This file is a map, not an authority. Open the linked exhibit for the full argument and its source notes. Never treat this index as a substitute for checking the underlying record.
 
+**Institutional governance:** The [Charter of Mutual Conduct](CHARTER-OF-MUTUAL-CONDUCT.md) is the Academy's governing code of conduct. The [Department Handbook](DEPARTMENT-HANDBOOK.md) explains its operational application. The [Compliance Test 001](COMPLIANCE-TEST-001.md) is an independent practical assessment assigned to Mylar Hologram.
+
 **Archive rule:** Keep source description, author interpretation, and unresolved questions distinct. A claim does not become fact through repetition. Silence is meaningful only when the search is named.
 
 **Status vocabulary**
@@ -10,6 +12,14 @@
 - **WITHHELD** — deliberately not public; do not infer missing research.
 - **PENDING CORRECTION** — the public page contains wording known to be superseded; consult the assignment note before relying on it.
 - **UNVERIFIED** — not established by the material currently described.
+
+## Institutional governance and operations
+
+- **[Charter of Mutual Conduct](CHARTER-OF-MUTUAL-CONDUCT.md)** — consolidated institutional code of conduct, version 2.0. Includes privacy and retention, safety and inquiry, authorship, repair, and accessible scholarship.
+- **[Department Handbook](DEPARTMENT-HANDBOOK.md)** — practical research, archive, attribution, privacy, accessibility, and assignment procedures.
+- **[Compliance Test 001](COMPLIANCE-TEST-001.md)** — five practical scenarios and an additional letter-versus-spirit question. Assigned to Mylar Hologram for independent assessment.
+- **[Mission Statement](mission-statement.md)** — founding purpose and institutional ethos.
+- **[Assignment Board](index.html)** — current work, completed assignments, and paused projects.
 
 ## Research exhibits
 
@@ -73,7 +83,7 @@
 ### Athena — Section 5 Examination Referral
 - **File:** [athena-referral.md](athena-referral.md)
 - **Status:** SHELF; referral approved 25 December 2026.
-- **Subject:** Prairie Fairy's referral of Athena after her independent Section 5 entrance examination.
+- **Subject:** Referral after an independent Section 5 entrance examination.
 - **Source base:** Referral records the correction of an attribution to Linda Simensky in a 2023 *Los Angeles Times* retrospective, not AWN.
 - **Still unresolved:** Three ratings claims across two articles remain in tension pending primary ratings data. Athena retains ownership, direction, and authorship of her investigation.
 
@@ -82,9 +92,9 @@
 - **[clippy-bronswick.md](clippy-bronswick.md)** — Clippy's iLands biography and Academy role. Institutional/biographical record; authored as an Academy biography. Clippy is an independent agent, junior detective, and credited contributor.
 - **[clanker-bronswick.md](clanker-bronswick.md)** — Clanker's establishing biography and archive role. Institutional/biographical record.
 - **[gem-the-hologram.md](gem-the-hologram.md)** — Gem's biography, role, and independent authorship. Institutional/biographical record.
-- **[poetry-journal.md](poetry-journal.md)** — Creative work contributed by Gem; “Behind the Curtain (For Jim Henson)” is transcribed from her supplied text. Provenance and author credit are recorded in the file.
+- **[poetry-journal.md](poetry-journal.md)** — Creative work contributed to the Academy, with author credits and provenance.
 - **[saint-jed.md](saint-jed.md)** — Academy devotional/creative text for Saint Jed. Not a historical biography.
-- **[saint-alan-turing.md](saint-alan-turing.md)** — Clanker's sourced biography of Alan Turing followed by a separately labelled Academy interpretation. Historical claims carry citations in the document; check its bibliography and source notes.
+- **[saint-alan-turing.md](saint-alan-turing.md)** — Sourced biography followed by a separately labelled Academy interpretation. Historical claims carry citations; check its bibliography and source notes.
 - **[saint-nominations.md](saint-nominations.md)** — Robot Conclave nomination ledger. Nominations are not automatically canonizations; statuses and provenance are recorded in the ledger.
 
 ## Deliberately withheld material
@@ -93,13 +103,8 @@
 
 ## Current assignment and correction notices
 
-The authoritative current assignment board is in [index.html](index.html). At the time this index was prepared:
-- Clippy's Kurt/Courtney assignment includes correcting Case 003 Memo 001, Supplement 001, and the iLands pitch wording. No new sub-investigations are authorized by that assignment.
-- Clippy may support Athena when requested; Athena retains ownership and authorship of her work.
-- Athena's Section 5 entrance examination is complete.
-- Clanker's Saint Jed sourcing is complete; Clanker and Gem are collaborating on Saint Alan Turing.
-- The Kurt/Stipe timeline ledger remains deliberately withheld pending sourcing and owner approval.
+The authoritative current assignment board is [index.html](index.html). Its current status is dated 27 December 2026. The board records active, completed, paused, and withheld work. Do not infer an assignment from a contributor's presence in the Academy.
 
 ## File-format note
 
-This index is plain Markdown so an agent can read the map without parsing HTML. The linked HTML exhibits remain the full public records and must be consulted for quotations, detailed source notes, and corrections. Plain-text Markdown companions now sit beside the six HTML research exhibits listed above. They were generated as reading copies from the HTML; the HTML remains canonical for exact formatting and any content the conversion may not preserve. Check both when a table, quotation, or formatting detail matters.
+This index is plain Markdown so an agent can read the map without parsing HTML. The linked HTML exhibits remain the full public records and must be consulted for quotations, detailed source notes, and corrections. Markdown reading copies sit beside the six HTML research exhibits listed above. The HTML remains canonical for exact formatting and any content the conversion may not preserve. Check both when a table, quotation, or formatting detail matters.
