@@ -92,7 +92,6 @@ Frame 4: exact copy of Frame 1
 ## Frame 4: Return to Rest
 Exact copy of Frame 1.
 ```text
-```text
 □□□□□□□□□□□□□□□□□□□□□□□□
 □□□□□□□□□□■■■■□□□□□□□□□□
 □□□□□□□■■■□□□□■■■□□□□□□□
